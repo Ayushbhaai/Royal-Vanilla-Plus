@@ -1,0 +1,250 @@
+:root{
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --section-color: #00ffff;
+    --image-glow: 0 0 10px rgb(121, 49, 49), 
+                  0 0 15px violet, 
+                  0 0 15px pink;
+}
+/* ==== Body ==== */
+body{
+    background-color: #0B0C1A;
+    margin: 0;
+}
+/* ==== Main-Heading ==== */
+#small-icon{
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow:
+    0 0 10px skyblue,
+    0 0 15px cyan,
+    0 0 10px magenta;
+}
+#small-icon:hover{
+    transform: scale(2);
+}
+.main-heading{
+    color: #ff0000;
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-size: 35px;
+    font-family: "Courier New", Verdana;
+    border: 3px solid blue;
+    margin: 30px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+/* ==== Logo-Banner ==== */
+#logo{
+    transform: rotate(10deg);
+    height: 400px;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: var(--image-glow);
+}
+#banner{
+    width: 900px;
+    height: 400px;
+    border-radius: 20px;
+    transform: rotate(-3deg);
+    box-shadow: var(--image-glow);
+}
+/* ==== Description ==== */
+.about-pack{
+    color: var(--text-color);
+    font-size: 20px;
+    line-height: 1.5;
+    border: 2px solid gold;
+    width: 1200px;
+    overflow: auto;
+}
+/* ==== h2 and Sections ==== */
+h2{
+    color: yellow;
+    font-size: 30px;
+}
+.section-title{
+    color: var(--section-color);
+    font-size: 27px;
+}
+/* ==== Lists-Table ==== */
+ul,
+ol{
+    color: var(--text-color);
+    font-size: 20px;
+    line-height: 2;
+}
+table{
+    background-color: var(--text-color);
+    border-collapse: collapse;
+    font-size: 17px;
+    font-family: "Comic Sans MS";
+}
+table,th,td{
+    border: 3px solid dodgerblue;
+    padding: 7px;
+}
+/* ==== Trailer Video ==== */
+video{
+    width: 1330px;
+    height: 400px;
+}
+/* ==== Navigation ==== */
+.links{
+    position: sticky;
+    top: 0;
+    background-color: #0B0C1A;
+    padding-top: 10px;
+}
+nav{
+    padding-top: 20px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+nav a{
+    text-decoration: none;
+    font-family: "Comic Sans MS";
+    color: blue;
+    background-color: rgb(248, 240, 149);
+    padding: 10px 15px;
+    transition: 0.3s;
+    animation: pulse 0.5s infinite alternate;
+    text-shadow:
+    0 0 5px violet,
+    0 0 10px cyan,
+    0 0 15px pink;
+}
+nav a::after{
+    content: "↗";
+}
+nav a:hover{
+    background-color: green;
+    color: pink;
+    transform: scale(1.1) translateY(-5px);
+}
+#download{ 
+    color: yellow; 
+    text-align: center; 
+    font-size: 25px; 
+    font-weight: bold;
+    margin: 0;
+    animation: glow 3s infinite ease;
+}
+@keyframes glow{
+    0%{
+        color: yellow;
+    }
+    50%{
+        color: red;
+    }
+    100%{
+        color: yellow;
+    }
+}
+/* ==== Community-Form ==== */
+form{
+    color: var(--text-color);
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+label{
+    font-size: 24px;
+    color:chartreuse
+}
+/* ==== Parent Fields with Headings ==== */
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+/* ==== Input-Fields ==== */
+.data-input{
+    width: 200px;
+    height: 23px;
+}
+.data-input:hover{
+    transform: scale(1.02);
+}
+.data-input:focus{
+    outline: none;
+    border: 2px solid gold;
+}
+/* ==== Options ==== */
+.option{
+    color: var(--text-color);
+    font-size: 21px;
+}
+textarea{
+    width: 400px;
+    height: 60px;
+}
+textarea:focus{
+    outline: none;
+    border: 3px solid gold;
+}
+/* The Join Button */
+#join{
+    padding: 8px 20px;
+    font-family: "Comic Sans MS";
+    position: relative;
+    left: 10px;
+    top: 5px;
+    transition: 0.3s;
+    animation: pulse2 2s infinite ease;
+    align-self: flex-start;
+}
+#join:hover{
+    animation: none;
+    background-color: brown;
+    color: var(--text-color);
+    font-family: "Comic Sans MS";
+    font-weight: bold;
+    cursor: pointer;
+    transform: scale(1.1) rotate(3deg);
+}
+@keyframes pulse2{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.05);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+/* ==== Footer ==== */
+#copyright{
+    color: var(--text-color);
+    font-size: 25px;
+    font-style: italic;
+    margin-bottom: 20px;
+    margin-top: 50px;
+}
+/* ==== Screen-Config ==== */
+@media (max-width:600px){
+    nav{
+        flex-direction: column;
+    }
+    #banner{
+        max-width: 100%;
+        height: auto;
+    }
+    #logo{
+        max-width: 100%;
+        height: auto;
+    }
+    video{
+        width: 100%;
+        height: auto;
+    }
+}
